@@ -49,6 +49,9 @@ Wrote ESP32 firmware in ESPHome (C++/YAML) for automated load-cell checks on an 
 <img src="assets/org-stw.svg" width="80" height="24" align="absmiddle" alt="">**[System Technology Works](https://www.systemtechnologyworks.com/)** · Robotics Intern · May–&#8288;Jul&nbsp;2025  
 Wrote Python motion-control software and tests for the Zeus 2Q humanoid robot, including a parameterized gait controller that replaced frame-by-frame servo sequences.
 
+**PrimeShine Detail Co.** · Owner/Operator · Mar&nbsp;2024–&#8288;present  
+Founded and run a seasonal mobile detailing business with 20+&nbsp;recurring clients, managed with Google Forms, Sheets and a card reader.
+
 ## Selected projects
 
 ### [Sheen](https://github.com/naikv0889/sheen-overview)
@@ -57,10 +60,10 @@ An app in development for PrimeShine Detail Co., the mobile auto-detailing busin
 ### [Discrete-Event Simulation](https://github.com/naikv0889/Discrete-Event-Simulation)
 A Python simulation and Streamlit dashboard for a six-station manual assembly line, modeling throughput, station utilization, bottlenecks, and cycle time.
 
-### [Haggle — Eranova AI Hackathon](https://github.com/naikv0889/haggle-case-study)
+### [Haggle - Eranova AI Hackathon](https://github.com/naikv0889/haggle-case-study)
 A team-built AI agent for supply-chain carrier negotiation. Our team placed second at Eranova's AI hackathon in Charlotte. [Hackathon post](https://www.linkedin.com/feed/update/urn:li:activity:7527219184653680640/)
 
-### [UGA Manufacturing Club website](https://uga-manufacturing-club.pages.dev)
+### [UGA Manufacturing Club (SME @ Georgia) website](https://uga-manufacturing-club.pages.dev)
 I architect and maintain the public site for SME @ Georgia, UGA's SME student chapter, as Technology Chair. It covers events, team, placements and sponsors.
 
 ## Skills
@@ -74,7 +77,7 @@ I architect and maintain the public site for SME @ Georgia, UGA's SME student ch
 
 ## Leadership
 
-**UGA's SME chapter (UGA Manufacturing Club)** · Helped lead the effort to charter UGA's first SME student chapter  
+**UGA Manufacturing Club (SME @ Georgia)** · Helped lead the effort to charter UGA's first SME student chapter  
 *Technology Chair* · Jun&nbsp;2026–&#8288;present  
 Architect and maintain the club's public website (Astro, TypeScript) and internal tools, and set up officer-succession documents and role-based GitHub access.  
 *President* · Aug&nbsp;2025–&#8288;Jun&nbsp;2026  
@@ -82,9 +85,6 @@ Led the club of 150+&nbsp;members and organized simulation workshops, Industry&n
 
 **UGA LLM Lab** · AI + Manufacturing Group Lead · Oct&nbsp;2026–&#8288;present  
 Lead the lab's AI + Manufacturing project group and recruit student members from across UGA, with coaching from the lab's PhD students.
-
-**PrimeShine Detail Co.** · Owner/Operator · Mar&nbsp;2024–&#8288;present  
-Founded and run a seasonal mobile detailing business with 20+&nbsp;recurring clients, managed with Google Forms, Sheets and a card reader. Sheen, an app in development, is intended to replace those tools, with planned bookings, client records and payments.
 
 ## Education
 
