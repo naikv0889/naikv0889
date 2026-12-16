@@ -18,7 +18,7 @@ My experience spans building automation at RoviSys, software engineering at Voya
 A Python simulation and Streamlit dashboard for a six-station manual assembly line, modeling throughput, station utilization, bottlenecks, and cycle time.
 
 ### [PrimeShine](https://github.com/naikv0889/primeshine)
-A web app for PrimeShine Detail Co., the mobile auto-detailing business I founded and operate.
+An earlier concept iteration of a web app for PrimeShine Detail Co., the mobile auto-detailing business I founded and operate.
 
 ### [Haggle — Eranova AI Hackathon](https://github.com/naikv0889/haggle-case-study)
 A team-built AI agent for supply-chain carrier negotiation. Our team placed second at Eranova's AI hackathon in Charlotte. [Hackathon post](https://www.linkedin.com/feed/update/urn:li:activity:7527219184653680640/)
