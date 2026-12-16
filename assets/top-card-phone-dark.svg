@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="398" viewBox="0 0 500 398" role="img" aria-labelledby="t">
+<title id="t">Engineering work: build, automate, operate</title>
+<style>
+text{font:600 25px -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;letter-spacing:-.3px;fill:#EDF4FB}
+.sub{font-weight:400;fill:#B0C4D9}
+.key{font:700 22px ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;letter-spacing:.6px;fill:#59E1D0}
+.pill{font:600 22px ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;letter-spacing:0;fill:#8FEADF}
+.now{font:600 24px -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;fill:#B0C4D9}
+.core{animation:core 4s ease-in-out infinite}
+@keyframes core{0%,100%{opacity:1}50%{opacity:.45}}
+.spin{transform-box:view-box;transform-origin:30px 159px;animation:spin 14s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.needle{transform-box:view-box;transform-origin:30px 285px;animation:sway 5.5s ease-in-out infinite}
+@keyframes sway{0%,100%{transform:rotate(0)}50%{transform:rotate(-30deg)}}
+@media (prefers-reduced-motion: reduce){.core,.spin,.needle{animation:none}}
+</style>
+<defs>
+<pattern id="g" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1.1" fill="#59E1D0" opacity=".07"/></pattern>
+</defs>
+<rect x="1" y="1" width="498" height="396" rx="18" fill="#0D1725" stroke="#2C4157" stroke-width="2"/>
+<rect x="1" y="1" width="498" height="396" rx="18" fill="url(#g)"/>
+<path stroke="#1F3044" stroke-width="1.5" d="M24 135H478M24 255H478M24 339H478"/>
+<g fill="none" stroke="#59E1D0" stroke-width="2" stroke-linecap="round"><rect x="21" y="30.0" width="18" height="18" rx="3"/><path d="M25 30.0v-4M25 48.0v4M21 34.0h-4M39 34.0h4"/><path d="M30 30.0v-4M30 48.0v4M21 39.0h-4M39 39.0h4"/><path d="M35 30.0v-4M35 48.0v4M21 44.0h-4M39 44.0h4"/></g><rect class="core" x="26" y="35.0" width="8" height="8" rx="1.5" fill="#59E1D0"/>
+<text class="key" x="52" y="46">BUILD</text>
+<text x="24" y="83">ESP32 firmware</text>
+<rect x="356.2" y="60.0" width="121.8" height="28" rx="14.0" fill="#0F2B30" stroke="#2C6B67" stroke-width="1.5"/><text class="pill" x="464.0" y="81.5" text-anchor="end">ESPHome</text>
+<text x="24" y="119">Robot motion control</text>
+<rect x="369.6" y="96.0" width="108.4" height="28" rx="14.0" fill="#0F2B30" stroke="#2C6B67" stroke-width="1.5"/><text class="pill" x="464.0" y="117.5" text-anchor="end">Python</text>
+<g class="spin" fill="none" stroke="#59E1D0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 159.0A10 10 0 0 1 37.0 152.0"/><path d="M32.0 150.0L37.0 152.0L38.0 146.5"/><path d="M40 159.0A10 10 0 0 1 23.0 166.0"/><path d="M28.0 168.0L23.0 166.0L22.0 171.5"/></g>
+<text class="key" x="52" y="166">AUTOMATE</text>
+<text x="24" y="203">AI-assisted migration</text>
+<rect x="302.6" y="180.0" width="175.4" height="28" rx="14.0" fill="#0F2B30" stroke="#2C6B67" stroke-width="1.5"/><text class="pill" x="464.0" y="201.5" text-anchor="end">OpenRewrite</text>
+<text class="sub" x="24" y="239">JUnit 4 to 5 harness</text>
+<rect x="262.4" y="216.0" width="215.6" height="28" rx="14.0" fill="#0F2B30" stroke="#2C6B67" stroke-width="1.5"/><text class="pill" x="464.0" y="237.5" text-anchor="end">Copilot agents</text>
+<g fill="none" stroke="#59E1D0" stroke-width="2.2" stroke-linecap="round"><path d="M18 285.0A12 12 0 0 1 42 285.0"/><path d="M21 279.0l2 1.5M30 276.0v2.5M39 279.0l-2 1.5"/></g><g class="needle"><path d="M30 285.0L36 277.0" stroke="#59E1D0" stroke-width="2.4" stroke-linecap="round"/></g><circle cx="30" cy="285.0" r="2.6" fill="#59E1D0"/>
+<text class="key" x="52" y="286">OPERATE</text>
+<text x="24" y="323">SCADA alarm dashboard</text>
+<rect x="342.8" y="300.0" width="135.2" height="28" rx="14.0" fill="#0F2B30" stroke="#2C6B67" stroke-width="1.5"/><text class="pill" x="464.0" y="321.5" text-anchor="end">Ignition</text>
+<rect x="24" y="348" width="60.2" height="30" rx="6" fill="none" stroke="#59E1D0" stroke-width="1.5"/>
+<text class="key" x="34" y="370">NOW</text>
+<text class="now" x="98.2" y="371">Sheen <tspan font-weight="400">· in development</tspan></text>
+</svg>

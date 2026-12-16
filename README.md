@@ -1,5 +1,7 @@
 <p align="center">
   <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/top-card-phone-dark.svg">
+    <source media="(max-width: 600px)" srcset="assets/top-card-phone-light.svg">
     <source media="(prefers-color-scheme: dark)" srcset="assets/top-card-dark.svg">
     <img src="assets/top-card-light.svg" width="760" alt="Engineering work. Build: ESP32 firmware (ESPHome) and robot motion control (Python). Automate: AI-assisted JUnit 4 to 5 migration harness (OpenRewrite with Copilot agents). Operate: SCADA alarm dashboard (Ignition). Now: Sheen, in development.">
   </picture>
