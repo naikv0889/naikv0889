@@ -51,14 +51,17 @@ Wrote Python motion-control software and tests for the Zeus 2Q humanoid robot, i
 
 ## Selected projects
 
+### [Sheen](https://github.com/naikv0889/sheen-overview)
+An app in development for PrimeShine Detail Co., the mobile auto-detailing business I founded and operate, with planned bookings, client records and payments. The public overview shows the build plan and a before-and-after of the booking flow; the source is private and Sheen is not deployed.
+
 ### [Discrete-Event Simulation](https://github.com/naikv0889/Discrete-Event-Simulation)
 A Python simulation and Streamlit dashboard for a six-station manual assembly line, modeling throughput, station utilization, bottlenecks, and cycle time.
 
-### [PrimeShine](https://github.com/naikv0889/primeshine)
-An earlier concept iteration of a web app for PrimeShine Detail Co., the mobile auto-detailing business I founded and operate.
-
 ### [Haggle — Eranova AI Hackathon](https://github.com/naikv0889/haggle-case-study)
 A team-built AI agent for supply-chain carrier negotiation. Our team placed second at Eranova's AI hackathon in Charlotte. [Hackathon post](https://www.linkedin.com/feed/update/urn:li:activity:7527219184653680640/)
+
+### [UGA Manufacturing Club website](https://uga-manufacturing-club.pages.dev)
+I architect and maintain the public site for SME @ Georgia, UGA's SME student chapter, as Technology Chair. It covers events, team, placements and sponsors.
 
 ## Skills
 
