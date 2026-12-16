@@ -20,6 +20,9 @@ A Python simulation and Streamlit dashboard for a six-station manual assembly li
 ### [PrimeShine](https://github.com/naikv0889/primeshine)
 A web app for PrimeShine Detail Co., the mobile auto-detailing business I founded and operate.
 
+### [Haggle — Eranova AI Hackathon](https://www.linkedin.com/feed/update/urn:li:activity:7527219184653680640/)
+A team-built AI agent for supply-chain carrier negotiation. Our team placed second at Eranova's AI hackathon in Charlotte.
+
 ## Experience
 
 **RoviSys Building Technologies** · Systems Engineering Co-op  
