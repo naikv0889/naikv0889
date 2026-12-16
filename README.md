@@ -29,9 +29,23 @@
 
 ## About
 
-I'm a computer science student at UGA with an emphasis in artificial intelligence. I build software and systems across manufacturing, robotics, and web applications—from assembly-line simulation to tools for real-world operations.
+I'm a computer science student at UGA with an emphasis in artificial intelligence, working toward software engineering, forward-deployed engineering, and product management roles. I build software and systems across manufacturing, robotics, and web applications, from assembly-line simulation to tools for real-&#8288;world operations.
 
 My experience spans building automation at RoviSys, software engineering at Voya Financial, and research and robotics work at UGA's Innovation Factory and System Technology Works.
+
+## Experience
+
+<img src="assets/org-rovisys.svg" width="80" height="24" align="absmiddle" alt="">**[RoviSys Building Technologies](https://www.rovisys.com/automation/building-automation/)** · Systems Engineering Co-op · Sep&nbsp;2026–&#8288;present  
+Building automation for a data-center client: shipped an Ignition SCADA alarm-status dashboard, set up and troubleshot OPC and Modbus device communications, and wrote Jython and SQL scripts for operator screens.
+
+<img src="assets/org-voya.svg" width="80" height="24" align="absmiddle" alt="">**[Voya Financial](https://www.voya.com/)** · Software Engineering Intern · May–&#8288;Aug&nbsp;2026  
+Built a JUnit&nbsp;4 to&nbsp;5 migration harness pairing deterministic OpenRewrite AST recipes with Copilot agents for cases the rules could not match, plus an internal blocker-triage tool.
+
+<img src="assets/org-innovation-factory.svg" width="80" height="24" align="absmiddle" alt="">**[The Innovation Factory, University of Georgia](https://factory.uga.edu/)** · Undergraduate Researcher, VIPR-&#8288;Lab · Aug&nbsp;2025–&#8288;May&nbsp;2026  
+Wrote ESP32 firmware in ESPHome (C++/YAML) for automated load-cell checks on an assembly line, and chose MQTT over HTTP for telemetry after benchmarking latency and reliability.
+
+<img src="assets/org-stw.svg" width="80" height="24" align="absmiddle" alt="">**[System Technology Works](https://www.systemtechnologyworks.com/)** · Robotics Intern · May–&#8288;Jul&nbsp;2025  
+Wrote Python motion-control software and tests for the Zeus 2Q humanoid robot, including a parameterized gait controller that replaced frame-by-frame servo sequences.
 
 ## Selected projects
 
@@ -43,20 +57,6 @@ An earlier concept iteration of a web app for PrimeShine Detail Co., the mobile 
 
 ### [Haggle — Eranova AI Hackathon](https://github.com/naikv0889/haggle-case-study)
 A team-built AI agent for supply-chain carrier negotiation. Our team placed second at Eranova's AI hackathon in Charlotte. [Hackathon post](https://www.linkedin.com/feed/update/urn:li:activity:7527219184653680640/)
-
-## Experience
-
-<img src="assets/org-rovisys.svg" width="80" height="24" align="absmiddle" alt="">**[RoviSys Building Technologies](https://www.rovisys.com/automation/building-automation/)** · Systems Engineering Co-op · Sep&nbsp;2026–&#8288;present  
-Building automation and data-center systems, including Ignition dashboards and Python and SQL tools.
-
-<img src="assets/org-voya.svg" width="80" height="24" align="absmiddle" alt="">**[Voya Financial](https://www.voya.com/)** · Software Engineering Intern · May–&#8288;Aug&nbsp;2026  
-Built tooling for a Java test-framework migration using rule-based AST transforms and an LLM harness, plus an internal blocker-triage tool.
-
-<img src="assets/org-innovation-factory.svg" width="80" height="24" align="absmiddle" alt="">**[The Innovation Factory, University of Georgia](https://factory.uga.edu/)** · Undergraduate Researcher, VIPR-&#8288;Lab · Aug&nbsp;2025–&#8288;May&nbsp;2026  
-Worked on embedded firmware and telemetry for automated load-cell checks on an assembly line.
-
-<img src="assets/org-stw.svg" width="80" height="24" align="absmiddle" alt="">**[System Technology Works](https://www.systemtechnologyworks.com/)** · Robotics Intern · May–&#8288;Jul&nbsp;2025  
-Wrote Python motion-control software and tests for the Zeus 2Q humanoid robot, including a parameterized gait controller that replaced frame-by-frame servo sequences.
 
 ## Skills
 
@@ -73,8 +73,8 @@ Architect and maintain the club's public website and internal tools.
 Led the club of 150+ members and organized workshops, tours and panels.
 
 **PrimeShine Detail Co.** · Owner/Operator · Mar&nbsp;2024–&#8288;present  
-Founded and run a seasonal mobile detailing business, first on Google Forms, Sheets and a card reader. Now replacing those tools with Sheen, PrimeShine's super app for booking, payments, client accounts and daily operations. It pairs a FastAPI and Postgres backend (Docker, CI) with a React web app and native SwiftUI (iOS) and Kotlin/Jetpack Compose (Android) apps, all built from one shared API spec. In development on test data; not yet live.
+Founded and run a seasonal mobile detailing business with 20+&nbsp;recurring clients, originally managed with Google Forms, Sheets and a card reader. Now replacing those tools with Sheen, PrimeShine's super app for booking, payments, client accounts and daily operations. It pairs a FastAPI and Postgres backend (Docker, CI) with a React web app and native SwiftUI (iOS) and Kotlin/Jetpack Compose (Android) apps, all built from one shared API spec. In development on test data; not yet live.
 
 ## Education
 
-**University of Georgia** · B.S. Computer Science, AI emphasis · Aug&nbsp;2024–&#8288;May&nbsp;2028&nbsp;(expected)
+**University of Georgia** · B.S. Computer Science, AI emphasis · Aug&nbsp;2024–&#8288;May&nbsp;2028&nbsp;(expected) · Dean's&nbsp;List&nbsp;(Summer&nbsp;2026)
