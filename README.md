@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-    <img src="assets/hero-light.svg" width="760" alt="Abstract diagram of a six-station assembly line with a queue forming ahead of one station">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/top-card-dark.svg">
+    <img src="assets/top-card-light.svg" width="760" alt="Engineering work. Build: ESP32 firmware (ESPHome) and robot motion control (Python). Automate: AI-assisted JUnit 4 to 5 migration harness (OpenRewrite with Copilot agents). Operate: SCADA alarm dashboard (Ignition). Now: Sheen, in development.">
   </picture>
 </p>
 
@@ -60,20 +60,26 @@ A team-built AI agent for supply-chain carrier negotiation. Our team placed seco
 
 ## Skills
 
-**Languages:** Java, Python, JavaScript, TypeScript, C, C++, SQL  
-**Tools & frameworks:** FastAPI, React, PostgreSQL, JUnit, Git, Linux, Ignition SCADA  
+**Languages:** Python, Java, C++, C, TypeScript, JavaScript, SQL, Swift, Kotlin  
+**Embedded & controls:** ESP32, ESPHome, MQTT, OPC, Modbus, Ignition SCADA, Linux  
+**Software & tools:** FastAPI, React, PostgreSQL, Docker, JUnit, OpenRewrite, Git  
+**AI-assisted development:** GitHub Copilot agents, MCP servers, Claude Code, OpenAI Codex  
+**Practices:** unit, integration and system testing; Agile (Scrum)  
 **Interests:** embedded systems, manufacturing, automation, and AI-assisted software development
 
 ## Leadership
 
-**UGA's SME chapter** · Helped found it  
+**UGA's SME chapter (UGA Manufacturing Club)** · Helped lead the effort to charter UGA's first SME student chapter  
 *Technology Chair* · Jun&nbsp;2026–&#8288;present  
-Architect and maintain the club's public website and internal tools.  
+Architect and maintain the club's public website (Astro, TypeScript) and internal tools, and set up officer-succession documents and role-based GitHub access.  
 *President* · Aug&nbsp;2025–&#8288;Jun&nbsp;2026  
-Led the club of 150+ members and organized workshops, tours and panels.
+Led the club of 150+&nbsp;members and organized simulation workshops, Industry&nbsp;4.0 lab tours and industry panels.
+
+**UGA LLM Lab** · AI + Manufacturing Group Lead · Oct&nbsp;2026–&#8288;present  
+Lead the lab's AI + Manufacturing project group and recruit student members from across UGA, with coaching from the lab's PhD students.
 
 **PrimeShine Detail Co.** · Owner/Operator · Mar&nbsp;2024–&#8288;present  
-Founded and run a seasonal mobile detailing business with 20+&nbsp;recurring clients, originally managed with Google Forms, Sheets and a card reader. Now replacing those tools with Sheen, PrimeShine's super app for booking, payments, client accounts and daily operations. It pairs a FastAPI and Postgres backend (Docker, CI) with a React web app and native SwiftUI (iOS) and Kotlin/Jetpack Compose (Android) apps, all built from one shared API spec. In development on test data; not yet live.
+Founded and run a seasonal mobile detailing business with 20+&nbsp;recurring clients, managed with Google Forms, Sheets and a card reader. Sheen, an app in development, is intended to replace those tools, with planned bookings, client records and payments.
 
 ## Education
 
