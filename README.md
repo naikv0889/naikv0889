@@ -1,10 +1,31 @@
-# Vedant Naik
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+    <img src="assets/hero-light.svg" width="760" alt="Abstract diagram of a six-station assembly line with a queue forming ahead of one station">
+  </picture>
+</p>
 
-**Computer Science @ University of Georgia** · Systems Engineering Co-op @ RoviSys Building Technologies
+<h1 align="center">Vedant Naik</h1>
 
-[Email](mailto:vvn77894@uga.edu) · [LinkedIn](https://www.linkedin.com/in/vedna/)
+<p align="center">
+  <b>Computer Science @ University of Georgia</b> · Systems Engineering Co-op @ RoviSys Building Technologies
+</p>
 
----
+<p align="center">
+  <a href="mailto:vvn77894@uga.edu"><img src="assets/button-email.svg" height="44" alt="Email"></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/vedna/"><img src="assets/button-linkedin.svg" height="44" alt="LinkedIn"></a>
+</p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tag-python-dark.svg"><img src="assets/tag-python-light.svg" height="28" alt="Python"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tag-java-dark.svg"><img src="assets/tag-java-light.svg" height="28" alt="Java"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tag-typescript-dark.svg"><img src="assets/tag-typescript-light.svg" height="28" alt="TypeScript"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tag-cpp-dark.svg"><img src="assets/tag-cpp-light.svg" height="28" alt="C++"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tag-sql-dark.svg"><img src="assets/tag-sql-light.svg" height="28" alt="SQL"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tag-numpy-dark.svg"><img src="assets/tag-numpy-light.svg" height="28" alt="NumPy"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tag-ignition-dark.svg"><img src="assets/tag-ignition-light.svg" height="28" alt="Ignition SCADA"></picture>
+</p>
 
 ## About
 
@@ -25,17 +46,17 @@ A team-built AI agent for supply-chain carrier negotiation. Our team placed seco
 
 ## Experience
 
-**RoviSys Building Technologies** · Systems Engineering Co-op  
+<img src="assets/org-rovisys.svg" width="80" height="24" align="absmiddle" alt="">**[RoviSys Building Technologies](https://www.rovisys.com/automation/building-automation/)** · Systems Engineering Co-op · Sep&nbsp;2026–&#8288;present  
 Building automation and data-center systems, including Ignition dashboards and Python and SQL tools.
 
-**Voya Financial** · Software Engineering Intern  
-Built tooling for a Java test-framework migration using rule-based transforms and an LLM harness.
+<img src="assets/org-voya.svg" width="80" height="24" align="absmiddle" alt="">**[Voya Financial](https://www.voya.com/)** · Software Engineering Intern · May–&#8288;Aug&nbsp;2026  
+Built tooling for a Java test-framework migration using rule-based AST transforms and an LLM harness, plus an internal blocker-triage tool.
 
-**UGA Innovation Factory (VIPR-Lab)** · Undergraduate Researcher  
+<img src="assets/org-innovation-factory.svg" width="80" height="24" align="absmiddle" alt="">**[The Innovation Factory, University of Georgia](https://factory.uga.edu/)** · Undergraduate Researcher, VIPR-&#8288;Lab · Aug&nbsp;2025–&#8288;May&nbsp;2026  
 Worked on embedded firmware and telemetry for automated load-cell checks on an assembly line.
 
-**System Technology Works** · Robotics Intern  
-Tested robot commands and built a Python gait controller.
+<img src="assets/org-stw.svg" width="80" height="24" align="absmiddle" alt="">**[System Technology Works](https://www.systemtechnologyworks.com/)** · Robotics Intern · May–&#8288;Jul&nbsp;2025  
+Wrote Python motion-control software and tests for the Zeus 2Q humanoid robot, including a parameterized gait controller that replaced frame-by-frame servo sequences.
 
 ## Skills
 
@@ -43,8 +64,17 @@ Tested robot commands and built a Python gait controller.
 **Tools & frameworks:** FastAPI, React, PostgreSQL, JUnit, Git, Linux, Ignition SCADA  
 **Interests:** embedded systems, manufacturing, automation, and AI-assisted software development
 
-## Education & leadership
+## Leadership
 
-**University of Georgia** · B.S. Computer Science, AI emphasis · Expected May 2028
+**UGA's SME chapter** · Helped found it  
+*Technology Chair* · Jun&nbsp;2026–&#8288;present  
+Architect and maintain the club's public website and internal tools.  
+*President* · Aug&nbsp;2025–&#8288;Jun&nbsp;2026  
+Led the club of 150+ members and organized workshops, tours and panels.
 
-I helped found and led UGA's SME chapter, and I run PrimeShine Detail Co.</p></p></h1>
+**PrimeShine Detail Co.** · Owner/Operator · Mar&nbsp;2024–&#8288;present  
+Founded and run a seasonal mobile detailing business, first on Google Forms, Sheets and a card reader. Now replacing those tools with Sheen, PrimeShine's super app for booking, payments, client accounts and daily operations. It pairs a FastAPI and Postgres backend (Docker, CI) with a React web app and native SwiftUI (iOS) and Kotlin/Jetpack Compose (Android) apps, all built from one shared API spec. In development on test data; not yet live.
+
+## Education
+
+**University of Georgia** · B.S. Computer Science, AI emphasis · Aug&nbsp;2024–&#8288;May&nbsp;2028&nbsp;(expected)

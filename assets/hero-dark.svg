@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 196" width="760" height="196" role="img" aria-label="Abstract diagram of a six-station assembly line with a queue forming ahead of one station">
+  <style>
+    .flow { stroke-dasharray: 1 11; animation: flow 1.6s linear infinite; }
+    .pulse { transform-box: fill-box; transform-origin: center; animation: pulse 3.2s ease-out infinite; }
+    @keyframes flow { to { stroke-dashoffset: -12; } }
+    @keyframes pulse { 0% { transform: scale(1); opacity: .55; } 70%, 100% { transform: scale(1.55); opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .flow, .pulse { animation: none; } .pulse { opacity: 0; } }
+  </style>
+  <defs>
+    <pattern id="g" width="19" height="19" patternUnits="userSpaceOnUse">
+      <circle cx="9.5" cy="9.5" r="1" fill="#2a313c"/>
+    </pattern>
+    <clipPath id="c"><rect x="1" y="1" width="758" height="194" rx="13"/></clipPath>
+  </defs>
+  <rect x="1" y="1" width="758" height="194" rx="13" fill="#151b23" stroke="#3d444d" stroke-width="1.5"/>
+  <rect x="1" y="1" width="758" height="194" fill="url(#g)" clip-path="url(#c)"/>
+  <g>
+    <rect x="79.0" y="36" width="34" height="62" rx="6" fill="#212830"/><rect x="79.0" y="68" width="34" height="30" rx="6" fill="#4493f8"/>
+    <rect x="192.6" y="36" width="34" height="62" rx="6" fill="#212830"/><rect x="192.6" y="58" width="34" height="40" rx="6" fill="#4493f8"/>
+    <rect x="306.2" y="36" width="34" height="62" rx="6" fill="#212830"/><rect x="306.2" y="64" width="34" height="34" rx="6" fill="#4493f8"/>
+    <rect x="419.8" y="36" width="34" height="62" rx="6" fill="#212830"/><rect x="419.8" y="36" width="34" height="62" rx="6" fill="#f0883e"/>
+    <rect x="533.4" y="36" width="34" height="62" rx="6" fill="#212830"/><rect x="533.4" y="76" width="34" height="22" rx="6" fill="#4493f8"/>
+    <rect x="647.0" y="36" width="34" height="62" rx="6" fill="#212830"/><rect x="647.0" y="70" width="34" height="28" rx="6" fill="#4493f8"/>
+  </g>
+  <g fill="none" stroke-linecap="round">
+    <line x1="44" y1="140" x2="710" y2="140" stroke="#3d444d" stroke-width="3"/>
+    <line class="flow" x1="44" y1="140" x2="710" y2="140" stroke="#4493f8" stroke-width="3"/>
+    <path d="M704 133 l8 7 l-8 7" stroke="#4493f8" stroke-width="3" stroke-linejoin="round"/>
+  </g>
+  <g>
+    <circle cx="152.8" cy="140" r="6" fill="#f0f6fc"/>
+    <circle cx="266.4" cy="140" r="6" fill="#f0f6fc"/>
+    <circle cx="406.8" cy="140" r="6" fill="#f0883e"/>
+    <circle cx="389.8" cy="140" r="6" fill="#f0883e"/>
+    <circle cx="372.8" cy="140" r="6" fill="#f0883e"/>
+    <circle cx="607.2" cy="140" r="6" fill="#f0f6fc"/>
+  </g>
+  <rect class="pulse" x="419.8" y="123" width="34" height="34" rx="9" fill="none" stroke="#f0883e" stroke-width="2.5"/>
+  <g>
+    <rect x="79.0" y="123" width="34" height="34" rx="9" fill="#0d1117" stroke="#f0f6fc" stroke-width="2.5"/>
+    <rect x="192.6" y="123" width="34" height="34" rx="9" fill="#0d1117" stroke="#f0f6fc" stroke-width="2.5"/>
+    <rect x="306.2" y="123" width="34" height="34" rx="9" fill="#0d1117" stroke="#f0f6fc" stroke-width="2.5"/>
+    <rect x="419.8" y="123" width="34" height="34" rx="9" fill="#5a2e0e" stroke="#f0883e" stroke-width="2.5"/>
+    <rect x="533.4" y="123" width="34" height="34" rx="9" fill="#0d1117" stroke="#f0f6fc" stroke-width="2.5"/>
+    <rect x="647.0" y="123" width="34" height="34" rx="9" fill="#0d1117" stroke="#f0f6fc" stroke-width="2.5"/>
+  </g>
+</svg>

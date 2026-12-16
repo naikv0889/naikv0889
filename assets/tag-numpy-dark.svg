@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 86 28" width="86" height="28" role="img" aria-label="NumPy">
+  <rect x=".75" y=".75" width="84.5" height="26.5" rx="13.25" fill="#151b23" stroke="#3d444d" stroke-width="1.5"/>
+  <rect x="11.5" y="9.5" width="9" height="9" rx="2" fill="#f0f6fc"/>
+  <text x="28" y="18.6" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="13" font-weight="500" textLength="44.7" fill="#f0f6fc">NumPy</text>
+</svg>
