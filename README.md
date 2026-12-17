@@ -1,3 +1,23 @@
+<h1 align="center">Vedant Naik</h1>
+
+<p align="center">
+  I build reliable software and systems for real-world operations, working across application code,
+  industrial controls and embedded hardware. I start from the process and the people in it: I collaborate
+  on engineering teams, serve my own business's clients, and have led a 150+&nbsp;member engineering club.
+  I'm working toward software engineering, forward-deployed engineering, and product management roles.
+</p>
+
+<p align="center">
+  <sub><b>B.S. Computer Science, AI emphasis @ University of Georgia</b> · in progress, expected May&nbsp;2028<br>
+  Systems Engineering Co-op @ RoviSys Building Technologies</sub>
+</p>
+
+<p align="center">
+  <a href="mailto:vvn77894@uga.edu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg"><img src="assets/btn-email-light.svg" height="34" alt="Email"></picture></a>&nbsp;
+  <a href="https://www.linkedin.com/in/vedna/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img src="assets/btn-linkedin-light.svg" height="34" alt="LinkedIn"></picture></a>&nbsp;
+  <a href="https://x.com/vvnaik_"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-x-dark.svg"><img src="assets/btn-x-light.svg" height="34" alt="X"></picture></a>
+</p>
+
 <p align="center">
   <picture>
     <source media="(max-width: 374px) and (prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="assets/bare-narrow-dark-ring.svg">
@@ -13,25 +33,6 @@
     <source media="(prefers-reduced-motion: no-preference)" srcset="assets/bare-desk-light-ring.svg">
     <img src="assets/bare-desk-light.svg" alt="Path so far, oldest to newest: 1. PrimeShine Detail Co. LLC, Owner/Operator, Mar 2024 to now (current); 2. University of Georgia, B.S. Computer Science, AI emphasis, Aug 2024 to May 2028 (expected, current); 3. System Technology Works, Robotics Intern, May to Jul 2025; 4. The Innovation Factory, University of Georgia, Undergraduate Researcher, Aug 2025 to May 2026; 5. UGA Manufacturing Club (SME @ Georgia), President, then Technology Chair, Aug 2025 to now (current); 6. Voya Financial, Software Engineering Intern, May to Aug 2026; 7. RoviSys Building Technologies, Systems Engineering Co-op, Sep 2026 to now (current).">
   </picture>
-</p>
-
-<h1 align="center">Vedant Naik</h1>
-
-<p align="center">
-  I build reliable software and systems for real-world operations, working across application code,
-  industrial controls and embedded hardware. I start from the process and the people in it: I collaborate
-  on engineering teams, serve my own business's clients, and have led a 150+&nbsp;member engineering club.
-</p>
-
-<p align="center">
-  <sub><b>B.S. Computer Science, AI emphasis @ University of Georgia</b> · in progress, expected May&nbsp;2028<br>
-  Systems Engineering Co-op @ RoviSys Building Technologies</sub>
-</p>
-
-<p align="center">
-  <a href="mailto:vvn77894@uga.edu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg"><img src="assets/btn-email-light.svg" height="34" alt="Email"></picture></a>&nbsp;
-  <a href="https://www.linkedin.com/in/vedna/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img src="assets/btn-linkedin-light.svg" height="34" alt="LinkedIn"></picture></a>&nbsp;
-  <a href="https://x.com/vvnaik_"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-x-dark.svg"><img src="assets/btn-x-light.svg" height="34" alt="X"></picture></a>
 </p>
 
 ## Right now
@@ -80,7 +81,7 @@ I architect and maintain the public site for SME @ Georgia, UGA's SME student ch
 
 **Languages:** Python, Java, C++, C, TypeScript, JavaScript, SQL, Swift, Kotlin  
 **Embedded & controls:** ESP32, ESPHome, MQTT, OPC, Modbus, Ignition SCADA, Linux  
-**Software & tools:** FastAPI, React, PostgreSQL, Docker, JUnit, OpenRewrite, Git  
+**Software & tools:** FastAPI, NumPy, React, PostgreSQL, Docker, JUnit, OpenRewrite, Git  
 **AI-assisted development:** GitHub Copilot agents, MCP servers, Claude Code, OpenAI Codex  
 **Practices:** unit, integration and system testing; Agile (Scrum)  
 
@@ -98,7 +99,7 @@ Lead the lab's AI + Manufacturing project group and recruit student members from
 ## Off the clock
 
 - Planning [Smart 4Runner](https://github.com/naikv0889/smart-4runner-concept), a concept for an offline, read-only assistant for an overlanding truck. Nothing is installed yet.
-- Designing [Ledger Node](https://github.com/naikv0889/ledger-node-concept), a listen-only CAN bus logger. Docs and diagrams only; no code yet.
+- Designing [Ledger Node](https://github.com/naikv0889/ledger-node-concept), a listen-only CAN bus logger. Docs and diagrams only; no published code.
 
 ## Education
 
