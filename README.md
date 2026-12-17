@@ -34,8 +34,8 @@ I’m interested in gaining experience across software engineering, product mana
 
 <p align="center">
   <picture>
-    <source media="(max-width: 1135px)" srcset="assets/path-mario-night-phone.png" width="376">
-    <img src="assets/path-mario-night-desk.png" width="760" alt="Path so far, oldest to newest: 1. PrimeShine Detail Co. LLC, Owner/Operator, Mar 2024 to now (current); 2. University of Georgia, B.S. Computer Science, Aug 2024 to May 2028 (expected, current); 3. System Technology Works, Robotics Intern, May to Jul 2025; 4. The Innovation Factory, University of Georgia, Undergraduate Researcher, Aug 2025 to May 2026; 5. UGA Manufacturing Club (SME @ Georgia), President, then Technology Chair, Aug 2025 to now (current); 6. Voya Financial, Software Engineering Intern, May to Aug 2026; 7. RoviSys Building Technologies, Systems Engineering Co-op, Sep 2026 to now (current); 8. Open slot, shown as a question block with Mario jumping toward it.">
+    <source media="(max-width: 1135px)" srcset="assets/Sunrise-Walk-Phone.webp" width="376">
+    <img src="assets/Sunrise-Walk-Path.webp" width="760" alt="Path so far, oldest to newest: 1. PrimeShine Detail Co. LLC, Owner/Operator, Mar 2024 to now (current); 2. University of Georgia, B.S. Computer Science, Aug 2024 to May 2028 (expected, current); 3. System Technology Works, Robotics Intern, May to Jul 2025; 4. The Innovation Factory, University of Georgia, Undergraduate Researcher, Aug 2025 to May 2026; 5. UGA Manufacturing Club (SME @ Georgia), President, then Technology Chair, Aug 2025 to now (current); 6. Voya Financial, Software Engineering Intern, May to Aug 2026; 7. RoviSys Building Technologies, Systems Engineering Co-op, Sep 2026 to now (current); 8. Open slot, shown as a question block with Mario jumping toward it.">
   </picture>
 </p>
 
