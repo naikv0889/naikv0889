@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <sub><b>B.S. Computer Science, AI emphasis @ University of Georgia</b> · in progress, expected May&nbsp;2028<br>
+  <sub><b>B.S. Computer Science @ University of Georgia</b> · in progress, expected May&nbsp;2028<br>
   Systems Engineering Co-op @ RoviSys Building Technologies</sub>
 </p>
 
@@ -31,7 +31,7 @@
     <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="assets/bare-desk-dark-ring.svg">
     <source media="(prefers-color-scheme: dark)" srcset="assets/bare-desk-dark.svg">
     <source media="(prefers-reduced-motion: no-preference)" srcset="assets/bare-desk-light-ring.svg">
-    <img src="assets/bare-desk-light.svg" alt="Path so far, oldest to newest: 1. PrimeShine Detail Co. LLC, Owner/Operator, Mar 2024 to now (current); 2. University of Georgia, B.S. Computer Science, AI emphasis, Aug 2024 to May 2028 (expected, current); 3. System Technology Works, Robotics Intern, May to Jul 2025; 4. The Innovation Factory, University of Georgia, Undergraduate Researcher, Aug 2025 to May 2026; 5. UGA Manufacturing Club (SME @ Georgia), President, then Technology Chair, Aug 2025 to now (current); 6. Voya Financial, Software Engineering Intern, May to Aug 2026; 7. RoviSys Building Technologies, Systems Engineering Co-op, Sep 2026 to now (current).">
+    <img src="assets/bare-desk-light.svg" alt="Path so far, oldest to newest: 1. PrimeShine Detail Co. LLC, Owner/Operator, Mar 2024 to now (current); 2. University of Georgia, B.S. Computer Science, Aug 2024 to May 2028 (expected, current); 3. System Technology Works, Robotics Intern, May to Jul 2025; 4. The Innovation Factory, University of Georgia, Undergraduate Researcher, Aug 2025 to May 2026; 5. UGA Manufacturing Club (SME @ Georgia), President, then Technology Chair, Aug 2025 to now (current); 6. Voya Financial, Software Engineering Intern, May to Aug 2026; 7. RoviSys Building Technologies, Systems Engineering Co-op, Sep 2026 to now (current).">
   </picture>
 </p>
 
@@ -45,6 +45,33 @@
 ## What ties it together
 
 Most of my work sits where software meets the people who run things: an operator watching data-center alarms, an assembly line that needs its load cells checked, a client booking a detail. I like starting from the process, choosing the simplest reliable piece (MQTT over HTTP after benchmarking both; deterministic OpenRewrite recipes before AI agents), and then shipping it.
+
+## Selected work
+
+### [Project Jupiter (synthetic demo)](https://github.com/naikv0889/project-jupiter-synthetic-demo)
+<a href="https://github.com/naikv0889/project-jupiter-synthetic-demo"><img src="assets/work-jupiter-workflow.png" width="480" alt="Workflow diagram from the Project Jupiter interactive visualization, a sanitized case study."></a>
+
+A clean-room, synthetic demo of a bounded, developer-supervised JUnit&nbsp;4 to JUnit Jupiter migration workflow, written from scratch on an invented Java/Maven fixture. Deterministic rules apply only the edits they can justify, six stop gates leave risky tests untouched for review, and the developer validates by compiling and running the tests before deciding. It is a separate demo, not the internal tool that inspired it. [Interactive visualization](https://vedant-project-jupiter.pages.dev/) · [Writeup](https://github.com/naikv0889/project-jupiter-synthetic-demo/blob/main/WRITEUP.md)
+
+### [Sheen](https://github.com/naikv0889/sheen-overview)
+<a href="https://github.com/naikv0889/sheen-overview"><picture><source media="(prefers-reduced-motion: no-preference)" srcset="assets/work-sheen-header.gif" type="image/gif"><img src="assets/work-sheen-header.svg" width="480" alt="Sheen header: a wipe across a dusty coupe reveals clean blue paint."></picture></a>
+
+An app in development for PrimeShine Detail Co., the mobile auto-detailing business I founded and operate, with planned bookings, client records and payments. The public overview shows the build plan and a before-and-after of the booking flow; the source is private and Sheen is not deployed.
+
+### [Haggle - Eranova AI Hackathon](https://github.com/naikv0889/haggle-case-study)
+<a href="https://github.com/naikv0889/haggle-case-study"><img src="assets/work-haggle-dashboard.jpeg" width="480" alt="Haggle dispatch desk with a dropped load on a map and four carrier negotiations."></a>
+
+A team-built AI agent for supply-chain carrier negotiation. Our team placed second at Eranova's AI hackathon in Charlotte. [Hackathon post](https://www.linkedin.com/feed/update/urn:li:activity:7527219184653680640/)
+
+### [Discrete-Event Simulation](https://github.com/naikv0889/Discrete-Event-Simulation)
+<a href="https://github.com/naikv0889/Discrete-Event-Simulation"><img src="assets/work-simulator-dashboard-clean.png" width="480" alt="Simulator dashboard showing throughput, first-pass yield, the bottleneck station and per-station cycle times."></a>
+
+A Python discrete-event simulation and Streamlit dashboard for a six-station manual assembly line. It reports throughput, first-pass yield and per-station cycle times, flags the slowest station as the bottleneck, and compares buffer layouts across replications. Built jointly, as equal contributors, with [Ayoub](https://github.com/AyoubHeydarzade).
+
+### [UGA Manufacturing Club (SME @ Georgia) website](https://uga-manufacturing-club.pages.dev)
+<a href="https://uga-manufacturing-club.pages.dev"><img src="assets/work-sme-website.png" width="480" alt="SME @ Georgia website home page with a group photo of members in hard hats."></a>
+
+I architect and maintain the public site for SME @ Georgia, UGA's SME student chapter, as Technology Chair. It covers events, team, placements and sponsors.
 
 ## Experience
 
@@ -62,20 +89,6 @@ Wrote Python motion-control software and tests for the Zeus 2Q humanoid robot, i
 
 **[PrimeShine Detail Co.](https://www.instagram.com/primeshinedetailco/)** · Owner/Operator · Mar&nbsp;2024–&#8288;present  
 Founded and run a seasonal mobile detailing business with 20+&nbsp;recurring clients, managed with Google Forms, Sheets and a card reader.
-
-## Selected work
-
-### [Sheen](https://github.com/naikv0889/sheen-overview)
-An app in development for PrimeShine Detail Co., the mobile auto-detailing business I founded and operate, with planned bookings, client records and payments. The public overview shows the build plan and a before-and-after of the booking flow; the source is private and Sheen is not deployed.
-
-### [Discrete-Event Simulation](https://github.com/naikv0889/Discrete-Event-Simulation)
-A Python discrete-event simulation and Streamlit dashboard for a six-station manual assembly line. It reports throughput, first-pass yield and per-station cycle times, flags the slowest station as the bottleneck, and compares buffer layouts across replications. Built jointly, as equal contributors, with [Ayoub](https://github.com/AyoubHeydarzade).
-
-### [Haggle - Eranova AI Hackathon](https://github.com/naikv0889/haggle-case-study)
-A team-built AI agent for supply-chain carrier negotiation. Our team placed second at Eranova's AI hackathon in Charlotte. [Hackathon post](https://www.linkedin.com/feed/update/urn:li:activity:7527219184653680640/)
-
-### [UGA Manufacturing Club (SME @ Georgia) website](https://uga-manufacturing-club.pages.dev)
-I architect and maintain the public site for SME @ Georgia, UGA's SME student chapter, as Technology Chair. It covers events, team, placements and sponsors.
 
 ## Toolbox
 
@@ -103,4 +116,4 @@ Lead the lab's AI + Manufacturing project group and recruit student members from
 
 ## Education
 
-**University of Georgia** · B.S. Computer Science, AI emphasis · Aug&nbsp;2024–&#8288;May&nbsp;2028&nbsp;(expected) · Dean's&nbsp;List&nbsp;(Summer&nbsp;2026)
+**University of Georgia** · B.S. Computer Science · Aug&nbsp;2024–&#8288;May&nbsp;2028&nbsp;(expected) · Dean's&nbsp;List&nbsp;(Summer&nbsp;2026)
