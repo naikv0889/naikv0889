@@ -45,7 +45,7 @@ I’m interested in gaining experience across software engineering, product mana
     <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="assets/bare-desk-dark-ring.svg">
     <source media="(prefers-color-scheme: dark)" srcset="assets/bare-desk-dark.svg">
     <source media="(prefers-reduced-motion: no-preference)" srcset="assets/bare-desk-light-ring.svg">
-    <img src="assets/bare-desk-light.svg" alt="Path so far, oldest to newest: 1. PrimeShine Detail Co. LLC, Owner/Operator, Mar 2024 to now (current); 2. University of Georgia, B.S. Computer Science, Aug 2024 to May 2028 (expected, current); 3. System Technology Works, Robotics Intern, May to Jul 2025; 4. The Innovation Factory, University of Georgia, Undergraduate Researcher, Aug 2025 to May 2026; 5. UGA Manufacturing Club (SME @ Georgia), President, then Technology Chair, Aug 2025 to now (current); 6. Voya Financial, Software Engineering Intern, May to Aug 2026; 7. RoviSys Building Technologies, Systems Engineering Co-op, Sep 2026 to now (current).">
+    <img src="assets/bare-desk-light.svg" alt="Path so far, oldest to newest: 1. PrimeShine Detail Co. LLC, Owner/Operator, Mar 2024 to now (current); 2. University of Georgia, B.S. Computer Science, Aug 2024 to May 2028 (expected, current); 3. System Technology Works, Robotics Intern, May to Jul 2025; 4. The Innovation Factory, University of Georgia, Undergraduate Researcher, Aug 2025 to May 2026; 5. UGA Manufacturing Club (SME @ Georgia), President, then Technology Chair, Aug 2025 to now (current); 6. Voya Financial, Software Engineering Intern, May to Aug 2026; 7. RoviSys Building Technologies, Systems Engineering Co-op, Sep 2026 to now (current); 8. Open slot: what's next.">
   </picture>
 </p>
 
