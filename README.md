@@ -1,15 +1,29 @@
 <h1 align="center">Vedant Naik</h1>
 
-<p align="center">
-  I build reliable software and systems for real-world operations, working across application code,
-  industrial controls and embedded hardware. I start from the process and the people in it: I collaborate
-  on engineering teams, serve my own business's clients, and have led a 150+&nbsp;member engineering club.
-  I'm working toward software engineering, forward-deployed engineering, and product management roles.
-</p>
+I’m a Computer Science undergraduate at the University of Georgia building experience across software engineering, embedded systems and automation.
+
+
+
+Through my internships and hands-on projects, I’ve worked on SCADA dashboard development, controls integration, embedded/IoT telemetry and developer tooling.
+
+
+
+Running my own business has taught me to understand customer needs and identify opportunities to improve efficiency. I built the company’s original systems, developed and refined products through direct customer feedback, and am now modernizing the technology behind the business.
+
+
+
+I served as president of the UGA Manufacturing Club. Membership reached 120+ by the end of its first year and 150+ following recruitment at the start of its second year. In fall 2026, we secured a charter from the Society of Manufacturing Engineers (SME), becoming one of three SME student chapters in Georgia.
+
+
+
+I’m interested in gaining experience across software engineering, product management and forward-deployed engineering. I want to build technology and create systems that help teams build better products faster.
+
+
+
 
 <p align="center">
   <sub><b>B.S. Computer Science @ University of Georgia</b> · in progress, expected May&nbsp;2028<br>
-  Systems Engineering Co-op @ RoviSys Building Technologies</sub>
+  Currently: Systems Engineering Co-op @ RoviSys Building Technologies</sub>
 </p>
 
 <p align="center">
