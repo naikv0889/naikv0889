@@ -111,8 +111,8 @@ Lead the lab's AI + Manufacturing project group and recruit student members from
 
 ## Off the clock
 
-- Planning [Smart 4Runner](https://github.com/naikv0889/smart-4runner-concept), a concept for an offline, read-only assistant for an overlanding truck. Nothing is installed yet.
-- Designing [Ledger Node](https://github.com/naikv0889/ledger-node-concept), a listen-only CAN bus logger. Docs and diagrams only; no published code.
+- Planning [Smart 4Runner](https://github.com/naikv0889/smart-4runner-concept), a concept for an offline, read-only assistant for an overlanding truck.
+- Designing [Ledger Node](https://github.com/naikv0889/ledger-node-concept), a listen-only CAN bus logger. Docs and diagrams.
 
 ## Education
 
