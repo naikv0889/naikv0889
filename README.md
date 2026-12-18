@@ -12,7 +12,7 @@ Running my own business has taught me to understand customer needs and identify 
 
 
 
-I served as president of the UGA Manufacturing Club. Membership reached 120+ by the end of its first year and 150+ following recruitment at the start of its second year. In fall 2026, we secured a charter from the Society of Manufacturing Engineers (SME), becoming one of three SME student chapters in Georgia.
+I've served as president of the UGA Manufacturing Club. In fall 2026, we secured a charter from the Society of Manufacturing Engineers (SME), becoming one of three SME student chapters in Georgia.
 
 
 
