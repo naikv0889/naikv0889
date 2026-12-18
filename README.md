@@ -8,7 +8,7 @@ I also run my own business. I built its original systems, refined its products t
 
 I served as president of the UGA Manufacturing Club and helped lead the effort to charter it with the Society of Manufacturing Engineers (SME). In fall 2026, it became one of three SME student chapters in Georgia.
 
-I’m interested in software engineering, product management and forward-deployed engineering. I want to build tools that help teams make better products, faster.
+I’m interested in software engineering, product management and forward-deployed engineering. I like starting from how people actually work, choosing the simplest reliable tool, and shipping it.
 
 **Portfolio:** [vedantnaik.pages.dev](https://vedantnaik.pages.dev)
 
@@ -38,10 +38,6 @@ I’m interested in software engineering, product management and forward-deploye
 - **Co-op at RoviSys.** Building automation for a data-center client: Ignition SCADA screens and OPC and Modbus device communications.
 - **Leading at the UGA LLM Lab.** I lead the AI + Manufacturing project group.
 - **Technology Chair, UGA Manufacturing Club (SME @ Georgia).** I maintain the [club website](https://uga-manufacturing-club.pages.dev).
-
-## What ties it together
-
-Most of my work sits where software meets the people who run things: an operator watching data-center alarms, an assembly line that needs its load cells checked, a client booking a detail. I like starting from the process, choosing the simplest reliable piece (MQTT over HTTP after benchmarking both; deterministic OpenRewrite recipes before AI agents), and then shipping it.
 
 ## Selected work
 
@@ -82,10 +78,10 @@ Built a JUnit&nbsp;4 to&nbsp;5 migration harness pairing deterministic OpenRewri
 Wrote ESP32 firmware in ESPHome (C++/YAML) for automated load-cell checks on an assembly line, and chose MQTT over HTTP for telemetry after benchmarking latency and reliability.
 
 **[System Technology Works](https://www.systemtechnologyworks.com/)** · Robotics Intern · May–&#8288;Jul&nbsp;2025  
-Wrote Python motion-control software and tests for the Zeus 2Q humanoid robot, including a parameterized gait controller that replaced frame-by-frame servo sequences.
+Used and tested the team’s Python motion-control software for the Zeus 2Q humanoid robot, including a parameterized gait controller that replaced frame-by-frame servo sequences.
 
 **[PrimeShine Detail Co.](https://www.instagram.com/primeshinedetailco/)** · Owner/Operator · Mar&nbsp;2024–&#8288;present  
-Founded and run a seasonal mobile detailing business with 20+&nbsp;recurring clients, managed with Google Forms, Sheets and a card reader.
+Founded and run a seasonal mobile detailing business with 20+&nbsp;recurring clients.
 
 ## Toolbox
 
