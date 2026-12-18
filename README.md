@@ -44,6 +44,11 @@ A from-scratch demo of a developer-supervised JUnit 4 to 5 migration on invented
 
 An app in development to handle bookings, client records and payments for PrimeShine Detail Co. Not deployed yet; source is private.
 
+### [PrimeShine Quote Agent (Salesforce Agentforce)](https://github.com/naikv0889/primeshine-agentforce-agent)
+<a href="https://github.com/naikv0889/primeshine-agentforce-agent"><img src="assets/work-agentforce-quote.png" width="480" alt="The agent quotes $150 for a complete interior detail, next to the steps it took, including the get quote action."></a>
+
+An Agentforce agent that quotes detailing jobs and takes booking requests for PrimeShine Detail Co. Apex code sets every price, and only the owner can confirm a job. Built by directing Claude Code; runs in a Salesforce test org with no live customers. [Test results](https://github.com/naikv0889/primeshine-agentforce-agent#test-results-2026-12-18)
+
 ### [Haggle - Eranova AI Hackathon](https://github.com/naikv0889/haggle-case-study)
 <a href="https://github.com/naikv0889/haggle-case-study"><img src="assets/work-haggle-dashboard.jpeg" width="480" alt="Haggle dispatch desk with a dropped load on a map and four carrier negotiations."></a>
 
