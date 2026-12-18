@@ -44,41 +44,41 @@ I’m interested in software engineering, product management and forward-deploye
 ### [Project Jupiter (synthetic demo)](https://github.com/naikv0889/project-jupiter-synthetic-demo)
 <a href="https://github.com/naikv0889/project-jupiter-synthetic-demo"><img src="assets/work-jupiter-workflow.png" width="480" alt="Workflow diagram from the Project Jupiter interactive visualization, a sanitized case study."></a>
 
-A clean-room, synthetic demo of a bounded, developer-supervised JUnit&nbsp;4 to JUnit Jupiter migration workflow, written from scratch on an invented Java/Maven fixture. Deterministic rules apply only the edits they can justify, six stop gates leave risky tests untouched for review, and the developer validates by compiling and running the tests before deciding. It is a separate demo, not the internal tool that inspired it. [Interactive visualization](https://vedant-project-jupiter.pages.dev/) · [Writeup](https://github.com/naikv0889/project-jupiter-synthetic-demo/blob/main/WRITEUP.md)
+A from-scratch demo of a developer-supervised JUnit 4 to 5 migration on invented code. Rules make only the edits they can justify and flag risky tests for review. [Interactive visualization](https://vedant-project-jupiter.pages.dev/) · [Writeup](https://github.com/naikv0889/project-jupiter-synthetic-demo/blob/main/WRITEUP.md)
 
 ### [Sheen](https://github.com/naikv0889/sheen-overview)
 <a href="https://github.com/naikv0889/sheen-overview"><picture><source media="(prefers-reduced-motion: no-preference)" srcset="assets/work-sheen-header.gif" type="image/gif"><img src="assets/work-sheen-header.svg" width="480" alt="Sheen header: a wipe across a dusty coupe reveals clean blue paint."></picture></a>
 
-An app in development for PrimeShine Detail Co., the mobile auto-detailing business I founded and operate, with planned bookings, client records and payments. The public overview shows the build plan and a before-and-after of the booking flow; the source is private and Sheen is not deployed.
+An app in development to handle bookings, client records and payments for PrimeShine Detail Co. Not deployed yet; source is private.
 
 ### [Haggle - Eranova AI Hackathon](https://github.com/naikv0889/haggle-case-study)
 <a href="https://github.com/naikv0889/haggle-case-study"><img src="assets/work-haggle-dashboard.jpeg" width="480" alt="Haggle dispatch desk with a dropped load on a map and four carrier negotiations."></a>
 
-A team-built AI agent for supply-chain carrier negotiation. Our team placed second at Eranova's AI hackathon in Charlotte. [Hackathon post](https://www.linkedin.com/feed/update/urn:li:activity:7527219184653680640/)
+A team-built AI agent for supply-chain carrier negotiation. Second place at Eranova's AI hackathon in Charlotte. [Hackathon post](https://www.linkedin.com/feed/update/urn:li:activity:7527219184653680640/)
 
 ### [Discrete-Event Simulation](https://github.com/naikv0889/Discrete-Event-Simulation)
 <a href="https://github.com/naikv0889/Discrete-Event-Simulation"><img src="assets/work-simulator-dashboard-clean.png" width="480" alt="Simulator dashboard showing throughput, first-pass yield, the bottleneck station and per-station cycle times."></a>
 
-A Python discrete-event simulation and Streamlit dashboard for a six-station manual assembly line. It reports throughput, first-pass yield and per-station cycle times, flags the slowest station as the bottleneck, and compares buffer layouts across replications. Built jointly, as equal contributors, with [Ayoub](https://github.com/AyoubHeydarzade).
+A Python simulation and Streamlit dashboard that finds the bottleneck on a six-station assembly line and compares buffer layouts. Built jointly, as equal contributors, with [Ayoub](https://github.com/AyoubHeydarzade).
 
 ### [UGA Manufacturing Club (SME @ Georgia) website](https://uga-manufacturing-club.pages.dev)
 <a href="https://uga-manufacturing-club.pages.dev"><img src="assets/work-sme-website.png" width="480" alt="SME @ Georgia website home page with a group photo of members in hard hats."></a>
 
-I architect and maintain the public site for SME @ Georgia, UGA's SME student chapter, as Technology Chair. It covers events, team, placements and sponsors.
+Public site for UGA's SME student chapter, which I build and maintain as Technology Chair.
 
 ## Experience
 
 **[RoviSys Building Technologies](https://www.rovisys.com/automation/building-automation/)** · Systems Engineering Co-op · Sep&nbsp;2026–&#8288;present  
-Building automation for a data-center client: shipped an Ignition SCADA alarm-status dashboard, set up and troubleshot OPC and Modbus device communications, and wrote Jython and SQL scripts for operator screens.
+Built an Ignition SCADA alarm dashboard, set up OPC and Modbus device communications, and wrote Jython and SQL scripts for a data-center client.
 
 **[Voya Financial](https://www.voya.com/)** · Software Engineering Intern · May–&#8288;Aug&nbsp;2026  
-Built a JUnit&nbsp;4 to&nbsp;5 migration harness pairing deterministic OpenRewrite AST recipes with Copilot agents for cases the rules could not match, plus an internal blocker-triage tool.
+Built a JUnit&nbsp;4 to&nbsp;5 migration harness using OpenRewrite recipes, with Copilot agents for cases the rules missed, plus an internal blocker-triage tool.
 
 **[The Innovation Factory, University of Georgia](https://factory.uga.edu/)** · Undergraduate Researcher, VIPR-&#8288;Lab · Aug&nbsp;2025–&#8288;May&nbsp;2026  
-Wrote ESP32 firmware in ESPHome (C++/YAML) for automated load-cell checks on an assembly line, and chose MQTT over HTTP for telemetry after benchmarking latency and reliability.
+Wrote ESP32 firmware for automated load-cell checks on an assembly line, using MQTT for telemetry after benchmarking it against HTTP.
 
 **[System Technology Works](https://www.systemtechnologyworks.com/)** · Robotics Intern · May–&#8288;Jul&nbsp;2025  
-Used and tested the team’s Python motion-control software for the Zeus 2Q humanoid robot, including a parameterized gait controller that replaced frame-by-frame servo sequences.
+Used and tested the team’s Python motion-control software for the Zeus 2Q humanoid robot.
 
 **[PrimeShine Detail Co.](https://www.instagram.com/primeshinedetailco/)** · Owner/Operator · Mar&nbsp;2024–&#8288;present  
 Founded and run a seasonal mobile detailing business with 20+&nbsp;recurring clients.
