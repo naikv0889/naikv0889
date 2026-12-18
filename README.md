@@ -1,17 +1,27 @@
 <h1 align="center">Vedant Naik</h1>
 
-Building software for industry: developer tools, operator dashboards, embedded telemetry, workflow automation
-github.com/naikv0889 | vvn77894@uga.edu | x.com/vvnaik_
-software engineering · applied AI · embedded/IoT · product · FDE
-**Portfolio:** [vedantnaik.pages.dev](https://vedantnaik.pages.dev)
-
-
-
 <p align="center">
-  <sub><b>B.S. Computer Science @ University of Georgia</b> · in progress, expected May&nbsp;2028<br>
-  Currently: Systems Engineering Co-op @ RoviSys Building Technologies</sub>
+  <b>Building software for industry</b><br>
+  developer tools, operator dashboards, embedded telemetry, workflow automation
 </p>
 
+<p align="center">
+  <a href="https://vedantnaik.pages.dev"><b>Portfolio</b></a> &nbsp;|&nbsp;
+  <a href="https://github.com/naikv0889">GitHub</a> &nbsp;|&nbsp;
+  <a href="https://x.com/vvnaik_">X</a> &nbsp;|&nbsp;
+  <a href="mailto:vvn77894@uga.edu">vvn77894@uga.edu</a>
+</p>
+
+<p align="center">
+  software engineering · applied AI · embedded/IoT · product · FDE
+</p>
+
+<p align="center">
+  <sub>
+    <b>B.S. Computer Science @ University of Georgia</b> · expected May&nbsp;2028<br>
+    Most recently: Systems Engineering Co-op @ RoviSys Building Technologies
+  </sub>
+</p>
 <p align="center">
   <a href="mailto:vvn77894@uga.edu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg"><img src="assets/btn-email-light.svg" height="34" alt="Email"></picture></a>&nbsp;
   <a href="https://www.linkedin.com/in/vedna/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img src="assets/btn-linkedin-light.svg" height="34" alt="LinkedIn"></picture></a>&nbsp;
