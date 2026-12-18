@@ -1,23 +1,16 @@
 <h1 align="center">Vedant Naik</h1>
 
-I’m a Computer Science undergraduate at the University of Georgia building experience across software engineering, embedded systems and automation.
+I’m a Computer Science student at the University of Georgia working across software engineering, applied AI and embedded systems.
 
+In my internships and projects, I’ve built SCADA dashboards, embedded and IoT telemetry, and developer tools, and worked on controls integration.
 
+I also run my own business. I built its original systems, refined its products through direct customer feedback, and am now modernizing the technology behind it. It has taught me to start with what customers need and look for ways to work more efficiently.
 
-Through my internships and hands-on projects, I’ve worked on SCADA dashboard development, controls integration, embedded/IoT telemetry and developer tooling.
+I served as president of the UGA Manufacturing Club and helped lead the effort to charter it with the Society of Manufacturing Engineers (SME). In fall 2026, it became one of three SME student chapters in Georgia.
 
+I’m interested in software engineering, product management and forward-deployed engineering. I want to build tools that help teams make better products, faster.
 
-
-Running my own business has taught me to understand customer needs and identify opportunities to improve efficiency. I built the company’s original systems, developed and refined products through direct customer feedback, and am now modernizing the technology behind the business.
-
-
-
-I've served as president of the UGA Manufacturing Club. In fall 2026, we secured a charter from the Society of Manufacturing Engineers (SME), becoming one of three SME student chapters in Georgia.
-
-
-
-I’m interested in gaining experience across software engineering, product management and forward-deployed engineering. I want to build technology and create systems that help teams build better products faster.
-
+**Portfolio:** [vedantnaik.pages.dev](https://vedantnaik.pages.dev)
 
 
 
