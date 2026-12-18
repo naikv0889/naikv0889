@@ -1,15 +1,8 @@
 <h1 align="center">Vedant Naik</h1>
 
-I’m a Computer Science student at the University of Georgia working across software engineering, applied AI and embedded systems.
-
-In my internships and projects, I’ve built SCADA dashboards, embedded and IoT telemetry, and developer tools, and worked on controls integration.
-
-I also run my own business. I built its original systems, refined its products through direct customer feedback, and am now modernizing the technology behind it. It has taught me to start with what customers need and look for ways to work more efficiently.
-
-I served as president of the UGA Manufacturing Club and helped lead the effort to charter it with the Society of Manufacturing Engineers (SME). In fall 2026, it became one of three SME student chapters in Georgia.
-
-I’m interested in software engineering, product management and forward-deployed engineering. I like starting from how people actually work, choosing the simplest reliable tool, and shipping it.
-
+Building software for industry: developer tools, operator dashboards, embedded telemetry, workflow automation
+github.com/naikv0889 | vvn77894@uga.edu | x.com/vvnaik_
+software engineering · applied AI · embedded/IoT · product · FDE
 **Portfolio:** [vedantnaik.pages.dev](https://vedantnaik.pages.dev)
 
 
